@@ -33,7 +33,7 @@ const Navbar = () => {
         <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
             <div className="navbar-container">
                 <Link to="/" className="navbar-logo">
-                    Randi-Pathania Studio
+                    RP Studio
                 </Link>
 
                 {/* Desktop Navigation */}
